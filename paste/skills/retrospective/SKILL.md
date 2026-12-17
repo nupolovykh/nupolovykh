@@ -5,22 +5,23 @@ description: "Review sent applications and their results, and draft the update o
 
 # Retrospective
 
-Linear writes follow the skill linear. Never open Claude in Chrome or any browser tool.
+Linear writes follow the skill linear.
 
 ## Read
 
 * Job Search issues in In Progress, In Review, Done and Canceled: labels (Market or Tier, CV, Letter tone if set), the send comment (the letter or form answers), status, and comments with the employer's replies.
-* [Job search strategy](https://app.notion.com/p/439ed76c4c448147a436f5f2c52ffd11), section Applications: the no-reply term.
-* [Letter recommendations](https://app.notion.com/p/439ed76c4c4481ebb2dce304a519aedb) (Notion).
+* Notion: [Job search strategy](https://app.notion.com/p/439ed76c4c448147a436f5f2c52ffd11), sections Applications (the no-reply term) and «Cover letter».
+* Notion: [Letter recommendations](https://app.notion.com/p/439ed76c4c4481ebb2dce304a519aedb).
 
 ## 1. Results
 
-Per application, one line: «EM-123 Title», Tier, letter tone, result: interview or test (In Review), offer (Done), rejection (Canceled, reason), no reply past the term, waiting.
+Per application, one line: «PS-123 Title», Tier, letter tone, result: interview or test (In Review), offer (Done), rejection (Canceled, reason), no reply past the term, waiting.
 
 ## 2. Recommendations
 
 * Compare the letters that got a reply with those that got a rejection or nothing: tone, length, what the letter stressed, how it matched the requirements.
 * Write only what the results show; each recommendation names the applications it rests on. Too few results: say so and change nothing.
+* Recommendations stay within the strategy's «Cover letter» rule.
 
 ## 3. The document
 
